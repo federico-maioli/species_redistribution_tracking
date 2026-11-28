@@ -211,7 +211,7 @@ Reflects thermal conditions in occupied habitat. \\
 
 \subsection*{Bayesian trend analysis}\label{sec:Bayesian trend analysis}
 
-We estimated temporal trends in the derived spatial and thermal metrics using Bayesian mixed-effects models that jointly model multiple, potentially correlated responses. Each response was modeled using a Student-t likelihood to provide robustness to extreme values \citep[e.g.,][]{anderson_black-swan_2017}, with uncertainty from the spatiotemporal modeling propagated via observation-specific standard errors. Correlations among responses were captured through a region-specific multivariate normal (MVN) covariance structure, allowing shared variation among spatial and thermal metrics to be estimated explicitly. Temporal trends were estimated hierarchically as varying slopes, with a global effect of time, region-level deviations, and species-specific deviations nested within regions, enabling inference across biological scales. To improve interpretability and facilitate model fitting, response variables and the time predictor were mean-centered within each species–region combination, such that their means equal zero. Under this parameterization, intercepts were omitted and all coefficients represent deviations from the species–region mean. Time was rescaled to decades, allowing slope parameters to be interpreted directly as rates of change per decade.
+We estimated temporal trends in the derived spatial and thermal metrics using Bayesian mixed-effects models that jointly model multiple, potentially correlated responses. Each response was modeled using a Student-t likelihood to provide robustness to extreme values \citep[e.g.,][]{anderson_black-swan_2017}, with uncertainty from the spatiotemporal modeling propagated via observation-specific standard errors. Correlations among responses were captured through a region-specific multivariate normal (MVN) covariance structure, allowing shared variation among spatial and thermal metrics to be estimated explicitly. Temporal trends were estimated hierarchically as varying slopes, with a global effect of time, region-level deviations, and species-specific deviations nested within regions, enabling inference across biological scales (see Supplementary Appendix B for the rationale behind this structure). To improve interpretability and facilitate model fitting, response variables and the time predictor were mean-centered within each species–region combination, such that their means equal zero. Under this parameterization, intercepts were omitted and all coefficients represent deviations from the species–region mean. Time was rescaled to decades, allowing slope parameters to be interpreted directly as rates of change per decade.
 Thus, the model can be written as:
 \begin{gather}
 y_{i}^{(j)} \sim \operatorname{Student\text{-}t}
@@ -278,7 +278,7 @@ All code used to perform the analyses and generate the figures is available at \
 
 
 
-\bibsplit[22]
+\bibsplit[14]
 %Use \bibsplit to split the references from the body of the text. Value "[3]" represents the number of reference in the left column (Note: Please avoid single column figures & tables on this page.)
 
 % Bibliography
